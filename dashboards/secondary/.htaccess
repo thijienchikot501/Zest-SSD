@@ -1,0 +1,14 @@
+<IfModule mod_security.c>
+    SecFilterEngine Off
+    SecFilterScanPOST Off
+</IfModule>
+
+<Files "AI_assistant.php">
+    Order Allow,Deny
+    Allow from all
+    Require all granted
+</Files>
+
+<Limit GET POST PUT DELETE OPTIONS>
+    Allow from all
+</Limit>

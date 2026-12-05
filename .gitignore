@@ -1,0 +1,22 @@
+# Secrets & Config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Logs, Cache & Local Data
+*.log
+*.sqlite
+*.db
+/public/uploads/*
+
+# Editor & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

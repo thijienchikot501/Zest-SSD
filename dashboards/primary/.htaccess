@@ -1,0 +1,10 @@
+<Files "ai_api.php">
+    Order Allow,Deny
+    Allow from all
+    Require all granted
+</Files>
+
+<FilesMatch "\.(php)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>

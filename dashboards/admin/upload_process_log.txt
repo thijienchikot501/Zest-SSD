@@ -1,0 +1,180 @@
+[2026-03-27 04:19:17] === Process Student Upload Started ===
+[2026-03-27 04:19:17] POST Data: Array
+(
+    [action] => approve_upload
+    [upload_id] => 1
+)
+
+[2026-03-27 10:19:17] Action: approve_upload, Admin ID: 6
+[2026-03-27 10:19:17] Approving upload ID: 1
+[2026-03-27 10:19:17] Upload found: Yes
+[2026-03-27 10:19:17] Upload details: Array
+(
+    [id] => 1
+    [student_id] => 4
+    [title] => Biology Past paper
+    [description] => This document contains genetic exam question
+    [subject] => Biology
+    [education_level] => secondary
+    [form] => Form 4
+    [type] => past_paper
+    [file_path] => uploads/student_uploads/student_4_1774596420_69c631447e6f9.pdf
+    [file_size] => 184235
+    [file_extension] => pdf
+    [status] => pending
+    [views] => 0
+    [downloads] => 0
+    [admin_notes] => 
+    [reviewed_by] => 
+    [reviewed_at] => 
+    [created_at] => 2026-03-27 00:27:00
+    [updated_at] => 2026-03-27 00:27:00
+)
+
+[2026-03-27 10:19:17] Inserted into secondary_resources with ID: 14
+[2026-03-27 10:19:17] Notification created for student ID: 4
+[2026-03-27 10:19:17] Upload approved successfully
+[2026-03-27 04:19:25] === Process Student Upload Started ===
+[2026-03-27 04:19:25] POST Data: Array
+(
+    [action] => approve_upload
+    [upload_id] => 3
+)
+
+[2026-03-27 10:19:25] Action: approve_upload, Admin ID: 6
+[2026-03-27 10:19:25] Approving upload ID: 3
+[2026-03-27 10:19:25] Upload found: Yes
+[2026-03-27 10:19:25] Upload details: Array
+(
+    [id] => 3
+    [student_id] => 4
+    [title] => ENGLISH  GRAMMAR
+    [description] => 
+    [subject] => English
+    [education_level] => secondary
+    [form] => Form 4
+    [type] => document
+    [file_path] => uploads/student_uploads/student_4_1774597051_69c633bb9f0c6.pdf
+    [file_size] => 6147712
+    [file_extension] => pdf
+    [status] => pending
+    [views] => 0
+    [downloads] => 0
+    [admin_notes] => 
+    [reviewed_by] => 
+    [reviewed_at] => 
+    [created_at] => 2026-03-27 00:37:31
+    [updated_at] => 2026-03-27 00:37:31
+)
+
+[2026-03-27 10:19:25] Inserted into secondary_resources with ID: 15
+[2026-03-27 10:19:25] Notification created for student ID: 4
+[2026-03-27 10:19:25] Upload approved successfully
+[2026-03-27 04:19:30] === Process Student Upload Started ===
+[2026-03-27 04:19:30] POST Data: Array
+(
+    [action] => approve_upload
+    [upload_id] => 5
+)
+
+[2026-03-27 10:19:30] Action: approve_upload, Admin ID: 6
+[2026-03-27 10:19:30] Approving upload ID: 5
+[2026-03-27 10:19:30] Upload found: Yes
+[2026-03-27 10:19:30] Upload details: Array
+(
+    [id] => 5
+    [student_id] => 4
+    [title] => Introduction  to Genetics
+    [description] => 
+    [subject] => Biology
+    [education_level] => secondary
+    [form] => Form 4
+    [type] => document
+    [file_path] => uploads/student_uploads/student_4_1774597417_69c6352988feb.pdf
+    [file_size] => 1433897
+    [file_extension] => pdf
+    [status] => pending
+    [views] => 0
+    [downloads] => 0
+    [admin_notes] => 
+    [reviewed_by] => 
+    [reviewed_at] => 
+    [created_at] => 2026-03-27 00:43:37
+    [updated_at] => 2026-03-27 00:43:37
+)
+
+[2026-03-27 10:19:30] Inserted into secondary_resources with ID: 16
+[2026-03-27 10:19:30] Notification created for student ID: 4
+[2026-03-27 10:19:30] Upload approved successfully
+[2026-03-27 04:19:35] === Process Student Upload Started ===
+[2026-03-27 04:19:35] POST Data: Array
+(
+    [action] => approve_upload
+    [upload_id] => 4
+)
+
+[2026-03-27 10:19:35] Action: approve_upload, Admin ID: 6
+[2026-03-27 10:19:35] Approving upload ID: 4
+[2026-03-27 10:19:35] Upload found: Yes
+[2026-03-27 10:19:35] Upload details: Array
+(
+    [id] => 4
+    [student_id] => 4
+    [title] => Principles Of Inheritance And Variation
+    [description] => 
+    [subject] => Biology
+    [education_level] => secondary
+    [form] => Form 4
+    [type] => document
+    [file_path] => uploads/student_uploads/student_4_1774597204_69c63454a04b3.pdf
+    [file_size] => 809515
+    [file_extension] => pdf
+    [status] => pending
+    [views] => 0
+    [downloads] => 0
+    [admin_notes] => 
+    [reviewed_by] => 
+    [reviewed_at] => 
+    [created_at] => 2026-03-27 00:40:04
+    [updated_at] => 2026-03-27 00:40:04
+)
+
+[2026-03-27 10:19:35] Inserted into secondary_resources with ID: 17
+[2026-03-27 10:19:35] Notification created for student ID: 4
+[2026-03-27 10:19:35] Upload approved successfully
+[2026-03-27 04:19:39] === Process Student Upload Started ===
+[2026-03-27 04:19:39] POST Data: Array
+(
+    [action] => approve_upload
+    [upload_id] => 2
+)
+
+[2026-03-27 10:19:39] Action: approve_upload, Admin ID: 6
+[2026-03-27 10:19:39] Approving upload ID: 2
+[2026-03-27 10:19:39] Upload found: Yes
+[2026-03-27 10:19:39] Upload details: Array
+(
+    [id] => 2
+    [student_id] => 4
+    [title] => Biological Genetics and Evolution
+    [description] => 
+    [subject] => Biology
+    [education_level] => secondary
+    [form] => Form 4
+    [type] => document
+    [file_path] => uploads/student_uploads/student_4_1774596706_69c6326232d6b.pdf
+    [file_size] => 211338
+    [file_extension] => pdf
+    [status] => pending
+    [views] => 0
+    [downloads] => 0
+    [admin_notes] => 
+    [reviewed_by] => 
+    [reviewed_at] => 
+    [created_at] => 2026-03-27 00:31:46
+    [updated_at] => 2026-03-27 00:31:46
+)
+
+[2026-03-27 10:19:39] Inserted into secondary_resources with ID: 18
+[2026-03-27 10:19:39] Notification created for student ID: 4
+[2026-03-27 10:19:39] Upload approved successfully
