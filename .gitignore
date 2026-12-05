@@ -20,3 +20,8 @@
 .idea/
 .DS_Store
 Thumbs.db
+
+# Project User Uploads & Admin Logs
+/uploads/
+/School/uploads/
+dashboards/admin/upload_process_log.txt
