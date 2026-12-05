@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="assets/zest-banner.png"
+       alt="Zest SSD AI-Powered E-Learning System"
+       width="100%">
+</p>
 # Zest SSD – AI-Powered E-Learning System
 
 **Intelligent Learning. Smarter Education. Better Outcomes.**
